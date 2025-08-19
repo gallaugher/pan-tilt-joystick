@@ -1,3 +1,6 @@
+Demo:
+[![Watch the video](https://img.youtube.com/vi/Ux2zZDztVCQ/maxresdefault.jpg)](https://youtube.com/shorts/Ux2zZDztVCQ)
+
 I used this with a joystick, two micro-servos, and a pantilt mechanism you can find here:
 https://www.thingiverse.com/thing:2467743
 
